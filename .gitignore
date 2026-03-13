@@ -1,0 +1,6 @@
+*.csv
+*.npy
+*.png
+__pycache__/
+*.pyc
+ids_env/
